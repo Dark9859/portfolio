@@ -1,0 +1,109 @@
+```html
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STEP STYLE — Магазин обуви</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">STEP<span>STYLE</span></div>
+
+    <nav>
+        <a href="#home">Главная</a>
+        <a href="#catalog">Каталог</a>
+        <a href="#about">О нас</a>
+        <a href="#contacts">Контакты</a>
+    </nav>
+
+    <button class="cart-btn" onclick="showCart()">
+        🛒 Корзина (<span id="cart-count">0</span>)
+    </button>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p class="small-title">НОВАЯ КОЛЛЕКЦИЯ 2026</p>
+        <h1>ТВОЙ СТИЛЬ.<br>ТВОЙ ШАГ.</h1>
+        <p>Стильная обувь для каждого дня.
+           Найди свою идеальную пару!</p>
+        <a href="#catalog" class="main-btn">Смотреть каталог</a>
+    </div>
+</section>
+
+<section class="categories">
+    <h2>Наш ассортимент</h2>
+
+    <div class="category-list">
+        <button onclick="filterProducts('all')">Все товары</button>
+        <button onclick="filterProducts('men')">Мужская</button>
+        <button onclick="filterProducts('women')">Женская</button>
+        <button onclick="filterProducts('sport')">Спортивная</button>
+    </div>
+</section>
+
+<section class="catalog" id="catalog">
+    <h2>Популярные товары</h2>
+
+    <input type="text" id="search"
+           placeholder="🔍 Найти обувь..."
+           oninput="searchProducts()">
+
+    <div class="products" id="products"></div>
+</section>
+
+<section class="about" id="about">
+    <h2>Почему STEP STYLE?</h2>
+
+    <div class="advantages">
+        <div>
+            <h3>🚚 Доставка</h3>
+            <p>Удобная доставка заказов.</p>
+        </div>
+
+        <div>
+            <h3>⭐ Качество</h3>
+            <p>Стильная обувь на каждый день.</p>
+        </div>
+
+        <div>
+            <h3>💳 Оплата</h3>
+            <p>Удобные способы оплаты.</p>
+        </div>
+    </div>
+</section>
+
+<section class="contacts" id="contacts">
+    <h2>Свяжитесь с нами</h2>
+    <p>Есть вопросы? Мы готовы помочь!</p>
+    <p>📞 +996 700 123 456</p>
+    <p>📍 Бишкек, Кыргызстан</p>
+</section>
+
+<div class="cart-modal" id="cart-modal">
+    <div class="cart-content">
+        <button class="close" onclick="closeCart()">✖</button>
+        <h2>Моя корзина 🛒</h2>
+
+        <div id="cart-items"></div>
+
+        <h3>Итого: <span id="total">0</span> сом</h3>
+
+        <button class="order-btn" onclick="orderProducts()">
+            Оформить заказ
+        </button>
+    </div>
+</div>
+
+<footer>
+    <h2>STEP STYLE</h2>
+    <p>© 2026 STEP STYLE. Все права защищены.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+```
